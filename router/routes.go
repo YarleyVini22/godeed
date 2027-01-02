@@ -6,6 +6,8 @@ import (
 )
 
 func setupRoutes(router *gin.Engine) {
+	//Initializer Handler
+	handler.InitHandler()
 
 	v1 := router.Group("/api/v1")
 	{
